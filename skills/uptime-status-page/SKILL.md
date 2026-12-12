@@ -3,9 +3,9 @@ name: uptime-status-page
 description: "Uptime checks, Linux server monitoring, and a public status page. Use when the user asks to monitor a health URL, see if a site is down, watch a server's CPU, memory, or disk, set up a status page, open an incident, or schedule maintenance."
 ---
 
-# QuickStatus
+# QuickStatus.dev
 
-QuickStatus probes a website, API, DNS name, or TCP host. A website check is up when the HTTP status is below 500. An API check is up on 200 unless the user set another code. A DNS check is up when the lookup succeeds. A TCP check is up when the connection succeeds, or when it fails if the user asked for that. Timeouts and other failures count as down. A server check is up while enough Linux machines with the QuickStatus.dev server agent keep reporting; it alerts on CPU, memory, disk, and processes from inside the machine.
+QuickStatus.dev probes a website, API, DNS name, or TCP host. A website check is up when the HTTP status is below 500. An API check is up on 200 unless the user set another code. A DNS check is up when the lookup succeeds. A TCP check is up when the connection succeeds, or when it fails if the user asked for that. Timeouts and other failures count as down. A server check is up while enough Linux machines with the QuickStatus.dev server agent keep reporting; it alerts on CPU, memory, disk, and processes from inside the machine.
 
 The same workspace publishes a status page, opens incidents, and schedules maintenance. Subscriber email goes out only when the user asks.
 

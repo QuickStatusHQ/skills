@@ -24,7 +24,7 @@ wire_codex() {
     echo "url = \"${MCP_URL}\""
     echo 'bearer_token_env_var = "SP_API_KEY"'
   } >>"$f"
-  echo "Codex: appended QuickStatus MCP to $f"
+  echo "Codex: appended QuickStatus.dev MCP to $f"
 }
 
 wire_cursor() {

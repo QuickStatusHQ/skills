@@ -1,10 +1,10 @@
 {
   "name": "quickstatus",
-  "displayName": "QuickStatus",
+  "displayName": "QuickStatus.dev",
   "version": "1.1.0",
   "description": "Uptime checks, Linux server monitoring, and a public status page.",
   "author": {
-    "name": "QuickStatus"
+    "name": "QuickStatus.dev"
   },
   "homepage": "https://quickstatus.dev",
   "repository": "https://github.com/QuickStatusHQ/skills",
