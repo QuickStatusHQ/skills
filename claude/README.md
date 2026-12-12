@@ -16,6 +16,6 @@ Claude Code asks for your API key when you enable the plugin and keeps it in its
 
 - MCP calls go to `https://api.quickstatus.dev/mcp` with your key in the `Authorization` header. Checks, status pages, incidents, and maintenance you create are stored in your QuickStatus.dev workspace.
 - The skill tells Claude to call `usage` before it creates anything, and to email status page subscribers only when you ask.
-- Server monitoring: when you ask Claude to watch a Linux machine and it has a root shell there, it asks first, then runs the install command that `create_check` returns. That command downloads `https://quickstatus.dev/agent/install.sh`, which fetches the agent release from GitHub and installs it as a root systemd service that reports to `https://api.quickstatus.dev`. Without a root shell, Claude gives you the command to run.
+- Server monitoring: Claude creates the server check and shows you its one-time install command. You run it on your servers; Claude never runs it. Install guide: https://quickstatus.dev/docs/server-agent
 
 Privacy: https://quickstatus.dev/privacy/. Terms: https://quickstatus.dev/terms/. Support: https://github.com/QuickStatusHQ/skills/issues

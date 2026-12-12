@@ -1,7 +1,7 @@
 {
   "name": "quickstatus",
   "displayName": "QuickStatus.dev",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Uptime monitoring for websites, APIs, DNS, TCP, and Linux servers, with status pages, incidents, and maintenance from QuickStatus.dev.",
   "author": {
     "name": "QuickStatus.dev",
