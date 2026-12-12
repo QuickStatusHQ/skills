@@ -19,8 +19,6 @@ npx skills add QuickStatusHQ/skills --skill uptime-status-page -a claude-code -a
 
 ## Connect
 
-If the QuickStatus.dev MCP tools are already available, as they are with the Claude plugin, skip to step 4.
-
 1. If `SP_API_KEY` is already set and starts with `sp_`, keep it. Otherwise ask once. An owner or admin creates the key at https://quickstatus.dev/app/api-keys.
 2. Export it in the shell. Never write the raw key into a committed file, and never print it back.
 3. Wire MCP for the agent you are (idempotent). From this skill folder:
