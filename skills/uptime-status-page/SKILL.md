@@ -3,9 +3,9 @@ name: uptime-status-page
 description: "Uptime checks, Linux server monitoring, and a public status page. Use when the user asks to monitor a health URL, see if a site is down, watch a server's CPU, memory, or disk, set up a status page, open an incident, or schedule maintenance."
 ---
 
-# QuickStatus
+# QuickStatus.dev
 
-QuickStatus probes a website, API, DNS name, or TCP host. A website check is up when the HTTP status is below 500. An API check is up on 200 unless the user set another code. A DNS check is up when the lookup succeeds. A TCP check is up when the connection succeeds, or when it fails if the user asked for that. Timeouts and other failures count as down. A server check is up while enough Linux machines with the QuickStatus.dev server agent keep reporting; it alerts on CPU, memory, disk, and processes from inside the machine.
+QuickStatus.dev probes a website, API, DNS name, or TCP host. A website check is up when the HTTP status is below 500. An API check is up on 200 unless the user set another code. A DNS check is up when the lookup succeeds. A TCP check is up when the connection succeeds, or when it fails if the user asked for that. Timeouts and other failures count as down. A server check is up while enough Linux machines with the QuickStatus.dev server agent keep reporting; it alerts on CPU, memory, disk, and processes from inside the machine.
 
 The same workspace publishes a status page, opens incidents, and schedules maintenance. Subscriber email goes out only when the user asks.
 
@@ -18,6 +18,8 @@ npx skills add QuickStatusHQ/skills --skill uptime-status-page -a claude-code -a
 ```
 
 ## Connect
+
+If the QuickStatus.dev MCP tools are already available, as they are with the Claude plugin, skip to step 4.
 
 1. If `SP_API_KEY` is already set and starts with `sp_`, keep it. Otherwise ask once. An owner or admin creates the key at https://quickstatus.dev/app/api-keys.
 2. Export it in the shell. Never write the raw key into a committed file, and never print it back.
