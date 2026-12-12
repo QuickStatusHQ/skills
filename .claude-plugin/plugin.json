@@ -1,5 +1,5 @@
 {
-  "name": "quickstatus-dev",
+  "name": "quickstatus",
   "displayName": "QuickStatus.dev",
   "version": "1.0.0",
   "description": "Uptime checks, Linux server monitoring, status pages, incidents, and maintenance from QuickStatus.dev.",

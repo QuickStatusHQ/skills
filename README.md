@@ -23,7 +23,7 @@ Use `cursor`, `claude`, or `all` instead of `codex`. Catalog: https://www.skills
 This repo is also a Claude Code plugin with the `uptime-status-page` skill and the QuickStatus.dev MCP server.
 
 ```
-/plugin install quickstatus-dev --marketplace QuickStatusHQ/skills
+/plugin install quickstatus --marketplace QuickStatusHQ/skills
 ```
 
 Claude Code asks for your API key when you enable the plugin and keeps it in its credential store. The plugin contains no key.
