@@ -7,7 +7,7 @@
   },
   "plugins": [
     {
-      "name": "quickstatus",
+      "name": "quickstatus-dev",
       "source": "./",
       "description": "Uptime checks, Linux server monitoring, status pages, incidents, and maintenance from QuickStatus.dev."
     }

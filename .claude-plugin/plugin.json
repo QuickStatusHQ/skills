@@ -1,5 +1,5 @@
 {
-  "name": "quickstatus",
+  "name": "quickstatus-dev",
   "displayName": "QuickStatus.dev",
   "version": "1.0.0",
   "description": "Uptime checks, Linux server monitoring, status pages, incidents, and maintenance from QuickStatus.dev.",
@@ -26,7 +26,7 @@
     }
   },
   "mcpServers": {
-    "quickstatus": {
+    "quickstatus.dev": {
       "type": "http",
       "url": "https://api.quickstatus.dev/mcp",
       "headers": {
