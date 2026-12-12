@@ -18,6 +18,24 @@ bash ~/.agents/skills/uptime-status-page/scripts/wire-mcp.sh codex
 
 Use `cursor`, `claude`, or `all` instead of `codex`. Catalog: https://www.skills.sh/quickstatushq/skills/uptime-status-page
 
+## Claude plugin
+
+This repo is also a Claude Code plugin with the `uptime-status-page` skill and the QuickStatus.dev MCP server.
+
+```
+/plugin install quickstatus --marketplace QuickStatusHQ/skills
+```
+
+Claude Code asks for your API key when you enable the plugin and keeps it in its credential store. The plugin contains no key.
+
+What it runs and sends:
+
+- MCP calls go to `https://api.quickstatus.dev/mcp` with your key in the `Authorization` header. Nothing else is contacted.
+- The skill tells Claude to call `usage` before it creates anything, and to email status page subscribers only when you ask.
+- `scripts/wire-mcp.sh` is for installs without the plugin. It edits `~/.codex/config.toml` or `~/.cursor/mcp.json`, or runs `claude mcp add`. The plugin never runs it.
+
+Local load from a clone: `claude --plugin-dir .`
+
 ## Cursor Marketplace
 
 This repo is also a Cursor plugin. After you install it, set `SP_API_KEY` under Plugins → Configure. The plugin does not contain a key.

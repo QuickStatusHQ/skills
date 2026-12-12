@@ -1,0 +1,37 @@
+{
+  "name": "quickstatus",
+  "displayName": "QuickStatus.dev",
+  "version": "1.0.0",
+  "description": "Uptime checks, Linux server monitoring, status pages, incidents, and maintenance from QuickStatus.dev.",
+  "author": {
+    "name": "QuickStatus.dev",
+    "url": "https://quickstatus.dev"
+  },
+  "homepage": "https://quickstatus.dev",
+  "repository": "https://github.com/QuickStatusHQ/skills",
+  "license": "MIT",
+  "keywords": ["monitoring", "uptime", "status-page", "incidents", "server-monitoring", "mcp"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://quickstatus.dev/docs/mcp/",
+  "supportUrl": "https://github.com/QuickStatusHQ/skills/issues",
+  "privacyPolicyUrl": "https://quickstatus.dev/privacy/",
+  "termsOfServiceUrl": "https://quickstatus.dev/terms/",
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "API key",
+      "description": "Workspace API key from https://quickstatus.dev/app/api-keys. Starts with sp_.",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "quickstatus": {
+      "type": "http",
+      "url": "https://api.quickstatus.dev/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.api_key}"
+      }
+    }
+  }
+}

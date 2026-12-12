@@ -1,0 +1,15 @@
+{
+  "name": "quickstatus",
+  "description": "The QuickStatus.dev plugin for Claude Code: uptime checks, server monitoring, and status pages.",
+  "owner": {
+    "name": "QuickStatus.dev",
+    "url": "https://quickstatus.dev"
+  },
+  "plugins": [
+    {
+      "name": "quickstatus",
+      "source": "./",
+      "description": "Uptime checks, Linux server monitoring, status pages, incidents, and maintenance from QuickStatus.dev."
+    }
+  ]
+}
