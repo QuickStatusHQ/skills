@@ -2,7 +2,7 @@
   "name": "quickstatus",
   "displayName": "QuickStatus.dev",
   "version": "1.0.0",
-  "description": "Uptime checks, Linux server monitoring, status pages, incidents, and maintenance from QuickStatus.dev.",
+  "description": "Uptime monitoring for websites, APIs, DNS, TCP, and Linux servers, with status pages, incidents, and maintenance from QuickStatus.dev.",
   "author": {
     "name": "QuickStatus.dev",
     "url": "https://quickstatus.dev"
@@ -10,7 +10,7 @@
   "homepage": "https://quickstatus.dev",
   "repository": "https://github.com/QuickStatusHQ/skills",
   "license": "MIT",
-  "keywords": ["monitoring", "uptime", "status-page", "incidents", "server-monitoring", "mcp"],
+  "keywords": ["uptime-monitoring", "uptime", "monitoring", "status-page", "incidents", "server-monitoring", "website-monitoring", "mcp"],
   "icon": "./assets/icon.png",
   "documentationUrl": "https://quickstatus.dev/docs/mcp/",
   "supportUrl": "https://github.com/QuickStatusHQ/skills/issues",
