@@ -11,7 +11,7 @@
   "repository": "https://github.com/QuickStatusHQ/skills",
   "license": "MIT",
   "keywords": ["uptime-monitoring", "uptime", "monitoring", "status-page", "incidents", "server-monitoring", "website-monitoring", "mcp"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://quickstatus.dev/docs/mcp/",
   "supportUrl": "https://github.com/QuickStatusHQ/skills/issues",
   "privacyPolicyUrl": "https://quickstatus.dev/privacy/",
