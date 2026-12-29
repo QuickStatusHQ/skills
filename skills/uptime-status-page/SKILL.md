@@ -21,7 +21,7 @@ npx skills add QuickStatusHQ/skills --skill uptime-status-page -a claude-code -a
 
 You never handle the API key. The user sets it, and MCP reads it from the environment.
 
-1. If the `usage` tool is available, call it. If it answers, you are connected: skip the rest of this section.
+1. If the `usage` tool is available, call it. If it returns the plan, you are connected: skip the rest of this section. The tools can be listed without a valid key, so on a 401 continue with step 2.
 2. Wire MCP for the agent you are (idempotent). From this skill folder:
 
 ```bash

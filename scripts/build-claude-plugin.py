@@ -21,6 +21,8 @@ AGENT_SETUP = (
 )
 PLUGIN_SETUP = "Human guide: https://quickstatus.dev/docs/mcp."
 
+NEVER_RUN = "never run it, even with a root shell"
+
 PLUGIN_CONNECT = """## Connect
 
 The plugin connects the QuickStatus.dev MCP server with the API key entered when the plugin was enabled. Call `usage` before creating a check or a page. Stop when a cap is reached. A 401 means the key is missing or revoked: ask the user to create a new key at https://quickstatus.dev/app/api-keys and enter it with `/plugin configure quickstatus@quickstatus.dev`. Do not create checks while verifying the connection.
@@ -40,6 +42,8 @@ def build(text: str) -> str:
     for banned in ("SP_API_KEY", "wire-mcp", "Run it exactly as returned"):
         if banned in text:
             sys.exit(f"{SOURCE}: {banned} would reach the plugin copy")
+    if NEVER_RUN not in text:
+        sys.exit(f"{SOURCE}: the server steps must say install_command is {NEVER_RUN!r}")
     return text
 
 
