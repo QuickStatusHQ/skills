@@ -2,7 +2,7 @@
 
 Uptime monitoring and status pages from your coding agent. Your agent watches websites, APIs, DNS, TCP ports, and Linux servers, publishes a status page, and opens incidents and maintenance through the QuickStatus.dev MCP server.
 
-A website check is up when the HTTP status is below 500. An API check is up on 200 unless another code is set. DNS is up when the lookup succeeds. TCP is up when the connection succeeds, or when it fails if that was the expected outcome. A server check watches Linux machines from the inside with the [server agent](https://quickstatus.dev/docs/server-agent): the agent creates the check, runs the install command when it has a root shell (after asking), and finishes when the first report arrives. The same workspace publishes a status page, opens incidents, and schedules maintenance. [QuickStatus.dev](https://quickstatus.dev).
+A website check is up when the HTTP status is below 500. An API check is up on 200 unless another code is set. DNS is up when the lookup succeeds. TCP is up when the connection succeeds, or when it fails if that was the expected outcome. A server check watches Linux machines from the inside with the [server agent](https://quickstatus.dev/docs/server-agent): the agent creates the check, sends you to its page for the install command, and finishes when the first report arrives. You run the command; the agent never does. The same workspace publishes a status page, opens incidents, and schedules maintenance. [QuickStatus.dev](https://quickstatus.dev).
 
 The server is `https://api.quickstatus.dev/mcp`. It uses a workspace API key (`SP_API_KEY`), not OAuth. Create the key at https://quickstatus.dev/app/api-keys. Setup steps: https://quickstatus.dev/docs/mcp.
 
@@ -12,7 +12,7 @@ The server is `https://api.quickstatus.dev/mcp`. It uses a workspace API key (`S
 npx skills add QuickStatusHQ/skills --skill uptime-status-page -a claude-code -a codex -g -y
 ```
 
-Then wire MCP (reads `SP_API_KEY` from the environment when tools run):
+Set the key in your own terminal with `export SP_API_KEY=sp_…`, and do not paste it into the chat. Then wire MCP (reads `SP_API_KEY` from the environment when tools run):
 
 ```bash
 bash ~/.agents/skills/uptime-status-page/scripts/wire-mcp.sh codex
